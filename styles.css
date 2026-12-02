@@ -1,1 +1,38 @@
 /*  your css code here. If applicable */
+body {
+    font-family: Arial;
+    background-color: #f5f5f5;
+}
+
+.card {
+    width: 400px;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    text-align: center;
+    margin: 50px auto;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card h1 {
+    font-size: 50px;
+    margin: 10px 0;
+}
+
+.card p {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.card button {
+    padding: 15px 30px;
+    background-color: coral;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
